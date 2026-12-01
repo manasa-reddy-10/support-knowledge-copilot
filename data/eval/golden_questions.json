@@ -1,0 +1,7 @@
+[
+  {"question": "How long should I hold the action button for a factory reset?", "relevant_sources": ["support-guide|9|0"], "answerable": true},
+  {"question": "Which Wi-Fi band is required for initial setup?", "relevant_sources": ["support-guide|2|0", "support-guide|5|0"], "answerable": true},
+  {"question": "What should I do if the hub is offline?", "relevant_sources": ["support-guide|6|0"], "answerable": true},
+  {"question": "Does the hub support satellite television?", "relevant_sources": [], "answerable": false}
+]
+
